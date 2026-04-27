@@ -1,5 +1,5 @@
 from .report_manager import *
-import logger
+from .logger import logger
 
 __version__ = "0.1.0"
 __all__ = ["simple_report", "parsing_args"]
