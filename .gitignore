@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache
+.coverage
+example.log
+math.csv
+physics.csv
+programming.csv
+csv_data
+htmlcov
+# Virtual environments
+.venv
